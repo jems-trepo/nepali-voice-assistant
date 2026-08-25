@@ -1,0 +1,14 @@
+# Environment variables containing secret keys
+.env
+.env.local
+
+# Virtual Environment
+venv/
+
+# Audio files generated during runtime
+*.wav
+*.mp3
+
+# Python cache & compiled binaries
+__pycache__/
+*.py[cod]
